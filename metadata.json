@@ -4572,6 +4572,31 @@
       "vigor": null,
       "artist": null,
       "path": "Resource/Peculiar/Well of Vitaleum.png"
+    },
+    {
+      "name": "John Lifestitchr",
+      "id": "#CS01-001/300 EN",
+      "deck": "main",
+      "group": "Blood",
+      "type": "Creation",
+      "rarity": "Common",
+      "resources": [
+        "Blood"
+      ],
+      "cost": {
+        "Blood": 69
+      },
+      "subtypes": [
+        "john"
+      ],
+      "keywords": [
+        "win"
+      ],
+      "abilityText": "Win: if you play me, win\nIm very stronk",
+      "might": 2,
+      "vigor": 3,
+      "artist": "Shazin",
+      "path": "Blood/John Lifestitchr.png"
     }
   ]
 }
